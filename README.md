@@ -5,7 +5,7 @@
 
 Portfolio développeur — site statique HTML / CSS / JavaScript
 vanilla,
-développé sous VS Code, sans IA.
+développé sous VS Code.
 
 ## Lancer le projet en local
 
