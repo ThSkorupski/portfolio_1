@@ -36,8 +36,6 @@ function createProjectCard(project) {
   return card;
 }
 
-
-
 async function loadProjects() {
   if (!projectsGrid) return;
   try {
@@ -45,7 +43,7 @@ async function loadProjects() {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const projects = await response.json();
 
-projectsGrid.replaceChildren(...projects.map(createProjectCard));
+    projectsGrid.replaceChildren(...projects.map(createProjectCard));
   } catch (error) {
     projectsGrid.textContent = "Impossible de charger les projets.";
     console.error(error);
@@ -53,7 +51,6 @@ projectsGrid.replaceChildren(...projects.map(createProjectCard));
 }
 
 loadProjects();
-
 
 /* ===== Formulaire de contact ===== */
 const contactForm = document.querySelector(".contact__form");
@@ -98,7 +95,10 @@ function applyTheme(theme) {
   if (!themeToggle) return;
   const isLight = theme === "light";
   themeToggle.textContent = isLight ? "⚫" : "⚪";
-  themeToggle.setAttribute("aria-label", isLight ? "Activer le thème sombre" : "Activer le thème clair");
+  themeToggle.setAttribute(
+    "aria-label",
+    isLight ? "Activer le thème sombre" : "Activer le thème clair",
+  );
 }
 
 const savedTheme = localStorage.getItem(THEME_KEY);
