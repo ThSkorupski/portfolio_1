@@ -22,4 +22,4 @@ développé sous VS Code, sans IA.
 - `css/style.css` — styles (BEM, mobile-first)
 - `js/main.js` — interactivité
 - `data/projects.json` — données des projets
-- `assets/images/` —
+- `assets/images/` — images
