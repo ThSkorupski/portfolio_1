@@ -1,3 +1,6 @@
+![CI](https://github.com/ThSkorupski/portfolio_1/actions/workflows/ci.yml/badge.svg)
+![Deploy](https://github.com/ThSkorupski/portfolio_1/actions/workflows/deploy.yml/badge.svg)
+
 # Mon portfolio
 
 Portfolio développeur — site statique HTML / CSS / JavaScript
@@ -15,4 +18,8 @@ développé sous VS Code, sans IA.
 
 ## Architecture
 
-- `index.html` — page unique (Hero, À propos, Projets, Contact) - `css/style.css` — styles (BEM, mobile-first) - `js/main.js` — interactivité - `data/projects.json` — données des projets - `assets/images/` —
+- `index.html` — page unique (Hero, À propos, Projets, Contact)
+- `css/style.css` — styles (BEM, mobile-first)
+- `js/main.js` — interactivité
+- `data/projects.json` — données des projets
+- `assets/images/` — images
