@@ -25,14 +25,18 @@ function createProjectCard(project) {
     tags.append(item);
   });
 
-  const link = document.createElement("a");
-  link.className = "card__link";
-  link.href = project.url;
-  link.target = "_blank";
-  link.rel = "noopener";
-  link.textContent = "Voir sur GitHub →";
+  card.append(title, description, tags);
 
-  card.append(title, description, tags, link);
+  if (project.url) {
+    const link = document.createElement("a");
+    link.className = "card__link";
+    link.href = project.url;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = "Voir sur GitHub →";
+    card.append(link);
+  }
+
   return card;
 }
 
